@@ -84,11 +84,8 @@ This is a supervised classification task with labelled churn outcomes, so accura
 
 # Repository Contents
 
-- `Customer_Churn_Analysis_Logistic_Regression.ipynb` - complete notebook with EDA, leak-free preprocessing, VIF diagnostics, six models, threshold tuning, visualizations, and report. Run with `jupyter notebook Customer_Churn_Analysis_Logistic_Regression.ipynb`.
-- `churn_data.csv` - contract, billing, and churn target fields.
-- `customer_data.csv` - customer demographics.
-- `internet_data.csv` - internet and add-on service subscriptions.
-- `Telecom_Churn_Data_Dictionary.csv` - variable names and descriptions.
+- `analysis.ipynb` - complete notebook with EDA, leak-free preprocessing, VIF diagnostics, six models, threshold tuning, visualizations, and report. Run with `jupyter notebook analysis.ipynb`.
+- `datasets.zip` - datasets used in the project.
 - `README.md` - project overview and summary of findings.
 
 # Conclusion
